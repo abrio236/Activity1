@@ -1,0 +1,25 @@
+const sectionA = ["Anna", "Brian", "Charlie"];
+const sectionB = ["Diana", "Ethan"];
+
+let combined = [...sectionA, ...sectionB];
+combined.push = ("Faith");
+console.log(combined);
+
+const car = {
+  brand: "Toyota",
+  model: "Corolla",
+  year: 2020,
+  owner: {
+    name: "Alex",
+    age: 30,
+  },
+};
+
+let {brand, model, year} = car;
+console.log(car.brand, car.model, (car.year));
+let {name, age} = car.owner;
+console.log(car.owner.name, car.owner.age);
+
+const grade = [75, 80, 90];
+constupdateGrades= grades.map(grades=> gardes + 5);
+console.log(updateGrades);
